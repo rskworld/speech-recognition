@@ -1,0 +1,24 @@
+# Speech Recognition Dataset - Requirements
+# 
+# Project: Speech Recognition Dataset
+# Website: https://rskworld.in
+# Founded by: Molla Samser
+# Designer & Tester: Rima Khatun
+# Email: help@rskworld.in
+# Support: support@rskworld.in
+# Phone: +91 93305 39277
+# 
+# © 2026 RSK World. All rights reserved.
+
+numpy>=1.21.0
+pandas>=1.3.0
+librosa>=0.9.0
+tensorflow>=2.8.0
+scikit-learn>=1.0.0
+matplotlib>=3.5.0
+seaborn>=0.11.0
+jupyter>=1.0.0
+tqdm>=4.62.0
+soundfile>=0.10.0
+scipy>=1.7.0
+

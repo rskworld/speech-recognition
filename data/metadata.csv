@@ -1,0 +1,51 @@
+id,file_name,speaker,duration,transcript,category,gender,age_group
+1,audio_001.wav,Speaker_001,2.34,"Hello, how are you today?",Greeting,Male,Adult
+2,audio_002.wav,Speaker_001,1.87,"Good morning",Greeting,Male,Adult
+3,audio_003.wav,Speaker_002,3.12,"Please turn on the lights",Command,Female,Adult
+4,audio_004.wav,Speaker_003,4.56,"What's the weather like outside?",Question,Male,Senior
+5,audio_005.wav,Speaker_004,2.89,"Set a timer for five minutes",Command,Female,Adult
+6,audio_006.wav,Speaker_002,2.15,"Thank you very much",Greeting,Female,Adult
+7,audio_007.wav,Speaker_005,3.45,"Can you play some music?",Command,Male,Young
+8,audio_008.wav,Speaker_001,2.67,"How much does it cost?",Question,Male,Adult
+9,audio_009.wav,Speaker_003,1.98,"Goodbye",Greeting,Male,Senior
+10,audio_010.wav,Speaker_004,3.78,"What time is it now?",Question,Female,Adult
+11,audio_011.wav,Speaker_006,2.45,"Turn off the television",Command,Male,Adult
+12,audio_012.wav,Speaker_007,3.21,"Where is the nearest hospital?",Question,Female,Senior
+13,audio_013.wav,Speaker_008,1.56,"Yes please",Greeting,Male,Young
+14,audio_014.wav,Speaker_009,2.89,"Call my mother",Command,Female,Adult
+15,audio_015.wav,Speaker_010,4.12,"What is the capital of France?",Question,Male,Adult
+16,audio_016.wav,Speaker_006,2.34,"Send a message to John",Command,Male,Adult
+17,audio_017.wav,Speaker_007,1.78,"No thank you",Greeting,Female,Senior
+18,audio_018.wav,Speaker_008,3.45,"Play the next song",Command,Male,Young
+19,audio_019.wav,Speaker_009,2.67,"How do I get there?",Question,Female,Adult
+20,audio_020.wav,Speaker_010,3.12,"Set an alarm for seven AM",Command,Male,Adult
+21,audio_021.wav,Speaker_011,2.89,"Nice to meet you",Greeting,Female,Adult
+22,audio_022.wav,Speaker_012,4.23,"What movies are playing tonight?",Question,Male,Young
+23,audio_023.wav,Speaker_013,1.98,"Stop the music",Command,Female,Adult
+24,audio_024.wav,Speaker_014,3.56,"Can you repeat that please?",Question,Male,Senior
+25,audio_025.wav,Speaker_015,2.45,"Open the door",Command,Female,Adult
+26,audio_026.wav,Speaker_011,3.78,"What is your name?",Question,Female,Adult
+27,audio_027.wav,Speaker_012,2.12,"Volume up",Command,Male,Young
+28,audio_028.wav,Speaker_013,2.89,"Have a nice day",Greeting,Female,Adult
+29,audio_029.wav,Speaker_014,3.34,"Search for Italian restaurants",Command,Male,Senior
+30,audio_030.wav,Speaker_015,2.56,"Read my emails",Command,Female,Adult
+31,audio_031.wav,Speaker_016,4.12,"What is the temperature today?",Question,Male,Adult
+32,audio_032.wav,Speaker_017,2.23,"Lock the front door",Command,Female,Young
+33,audio_033.wav,Speaker_018,1.89,"See you later",Greeting,Male,Adult
+34,audio_034.wav,Speaker_019,3.67,"Navigate to the airport",Command,Female,Adult
+35,audio_035.wav,Speaker_020,2.45,"Pause the video",Command,Male,Senior
+36,audio_036.wav,Speaker_016,3.89,"How far is the beach?",Question,Male,Adult
+37,audio_037.wav,Speaker_017,2.78,"Dim the lights to fifty percent",Command,Female,Young
+38,audio_038.wav,Speaker_018,2.34,"Good evening",Greeting,Male,Adult
+39,audio_039.wav,Speaker_019,4.45,"Find me a recipe for pasta",Command,Female,Adult
+40,audio_040.wav,Speaker_020,2.12,"Skip this track",Command,Male,Senior
+41,audio_041.wav,Speaker_021,3.23,"What are my appointments today?",Question,Female,Adult
+42,audio_042.wav,Speaker_022,2.56,"Close the window",Command,Male,Adult
+43,audio_043.wav,Speaker_023,1.78,"Thanks a lot",Greeting,Female,Young
+44,audio_044.wav,Speaker_024,3.89,"How do you spell that?",Question,Male,Adult
+45,audio_045.wav,Speaker_025,2.45,"Increase the brightness",Command,Female,Adult
+46,audio_046.wav,Speaker_021,4.12,"What is the stock price of Apple?",Question,Female,Adult
+47,audio_047.wav,Speaker_022,2.89,"Add milk to my shopping list",Command,Male,Adult
+48,audio_048.wav,Speaker_023,2.34,"Good night",Greeting,Female,Young
+49,audio_049.wav,Speaker_024,3.56,"Show me photos from last week",Command,Male,Adult
+50,audio_050.wav,Speaker_025,2.78,"Translate hello to Spanish",Command,Female,Adult

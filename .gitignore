@@ -1,0 +1,76 @@
+# Speech Recognition Dataset - .gitignore
+# 
+# Project: Speech Recognition Dataset
+# Website: https://rskworld.in
+# Founded by: Molla Samser
+# Designer & Tester: Rima Khatun
+# Email: help@rskworld.in
+# Support: support@rskworld.in
+# Phone: +91 93305 39277
+# 
+# © 2026 RSK World. All rights reserved.
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+
+# Audio files (large files)
+data/audio/*.wav
+data/audio/*.mp3
+data/audio/*.flac
+
+# Features (generated files)
+data/features/*.npy
+data/features/features_metadata.csv
+
+# Models
+models/*.h5
+models/*.pkl
+models/*.pb
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
